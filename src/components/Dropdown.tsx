@@ -105,7 +105,7 @@ const styles = StyleSheet.create({
     backgroundColor: "rgba(0,0,0,0.2)",
   },
   dropdownList: {
-    marginTop:-415,
+    marginTop:-430,
     marginHorizontal: 40,
     backgroundColor: "#fff",
     borderRadius: 8,

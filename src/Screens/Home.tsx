@@ -7,15 +7,15 @@ import SvgUser from '../assets/svg/SvgUser';
 import Dropdown from '../components/Dropdown'
 import StatusCard from '../components/StatusCard';
 import SuccessTrackChart from '../components/SucessTrackChart';
-// import {logo} from '../utils/Images'
+ import {logoDark,logoLight} from '../utils/Images'
+import Feedback from '../components/FeedBack';
 
 
 function Home() {
   const isDarkMode = useColorScheme() === "dark";
   const themeColors = isDarkMode ? Appcolor.dark: Appcolor.light;
  
-const logoLight = require('../assets/Images/logo.png');
-const logoDark = require('../assets/Images/logow.png');
+
 
   return (
    <ScrollView
@@ -25,7 +25,7 @@ const logoDark = require('../assets/Images/logow.png');
 
    <View style={styles.container}>
   <View style={styles.mainContainer}>
-    {/* Logo */}
+    
     <View>
      
       <Image
@@ -70,6 +70,7 @@ const logoDark = require('../assets/Images/logow.png');
    <SuccessTrackChart/>
   
    </View>
+   <Feedback/>
 </View>
 </ScrollView>
 
@@ -88,7 +89,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "space-between", 
     paddingHorizontal: 10,
-  marginTop: Platform.OS === 'ios' ? 60 : 0
+  marginTop: Platform.OS === 'ios' ? 60 : 50
 ,
   },
   image: {

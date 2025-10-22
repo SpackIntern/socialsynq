@@ -39,24 +39,7 @@ const Post: React.FC = () => {
   const isDarkMode = useColorScheme() === "dark";
   const themeColors = isDarkMode ? Appcolor.dark: Appcolor.light;
 
-// const renderItem: ListRenderItem<PostItem> = ({ item }) => (
-//   <TouchableOpacity
-//     style={styles.card}
-//     onPress={() => navigation.navigate("Card")}
-//   >
- 
-//     <View style={styles.topRow}>
-//       <Text style={styles.time}>{item.time}</Text>
-//       <Text style={styles.brand}> {item.brand}</Text>
-//     </View>
 
-   
-//     <View style={styles.contentRow}>
-//       <Image source={item.image} style={styles.thumbnail} />
-//       <Text style={styles.title}>{item.title}</Text>
-//     </View>
-//   </TouchableOpacity>
-// );
 
 const renderItem: ListRenderItem<PostItem> = ({ item }) => (
   <TouchableOpacity
@@ -80,7 +63,7 @@ const renderItem: ListRenderItem<PostItem> = ({ item }) => (
 
   return (
      <SafeAreaView style={[styles.container, { backgroundColor: themeColors.background }]}>
-      {/* Header */}
+     
       <View style={[styles.headerContainer]}>
         <TouchableOpacity
           onPress={() => navigation.goBack()}
@@ -91,7 +74,7 @@ const renderItem: ListRenderItem<PostItem> = ({ item }) => (
         </TouchableOpacity>
       </View>
 
-      {/* Post List */}
+   
      <FlatList
   data={posts}
   keyExtractor={(item) => item.id}
